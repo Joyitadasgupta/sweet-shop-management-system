@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Shop Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+    <div class="top-bar">
+        <h2>Available Sweets 🍭</h2>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div id="sweets" class="sweets-grid"></div>
+</div>
+
+<!-- ✅ app.js INCLUDED ONLY ONCE -->
+<script src="app.js"></script>
+
+<!-- ✅ loadSweets CALLED ONLY ONCE -->
+<script>
+    loadSweets();
+</script>
+
+</body>
+</html>

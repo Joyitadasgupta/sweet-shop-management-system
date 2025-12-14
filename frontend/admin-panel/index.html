@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sweet Shop Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="center-card">
+  <h1>🍬 Sweet Shop</h1>
+  <h2>Admin Login</h2>
+
+  <input type="text" id="username" placeholder="Username" />
+  <input type="password" id="password" placeholder="Password" />
+
+  <button onclick="login()">Login</button>
+  <p id="loginMsg" class="msg"></p>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="hidden">
+
+  <header>
+    <h1>🍭 Admin Dashboard</h1>
+    <button class="logout" onclick="logout()">Logout</button>
+  </header>
+
+  <div class="cards">
+
+    <!-- ADD -->
+    <div class="card">
+      <h2>Add Sweet</h2>
+      <input id="addName" placeholder="Name">
+      <input id="addCategory" placeholder="Category">
+      <input id="addPrice" placeholder="Price">
+      <input id="addQty" placeholder="Quantity">
+      <button onclick="addSweet()">Add</button>
+      <p id="addMsg" class="msg"></p>
+    </div>
+
+    <!-- UPDATE -->
+    <div class="card">
+      <h2>Update Sweet</h2>
+      <input id="upId" placeholder="Sweet ID">
+      <input id="upPrice" placeholder="New Price">
+      <input id="upQty" placeholder="New Quantity">
+      <button onclick="updateSweet()">Update</button>
+      <p id="updateMsg" class="msg"></p>
+    </div>
+
+    <!-- DELETE -->
+    <div class="card">
+      <h2>Delete Sweet</h2>
+      <input id="delId" placeholder="Sweet ID">
+      <button class="danger" onclick="deleteSweet()">Delete</button>
+      <p id="deleteMsg" class="msg"></p>
+    </div>
+
+  </div>
+
+  <!-- VIEW SWEETS -->
+  <!-- <div class="table-card">
+    <h2>All Sweets</h2>
+    <button onclick="loadSweets()">Refresh</button>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th><th>Name</th><th>Category</th><th>Price</th><th>Qty</th>
+        </tr>
+      </thead>
+      <tbody id="sweetTable"></tbody>
+    </table> -->
+    <button class="view-btn" onclick="goToUserSweets()">
+   View All Sweets
+</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
